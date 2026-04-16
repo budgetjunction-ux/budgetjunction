@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUDGET JUNCTION | Customized Acrylic & Printing Works</title>
+  <meta name="description" content="BUDGET JUNCTION - Customized acrylic gifts, keychains, name plates, mobile skins, nikah books, Eid cards and more. Order on WhatsApp." />
+  <style>
+    :root{
+      --bg:#f7fbff;
+      --surface:#ffffff;
+      --text:#172033;
+      --muted:#5d6b82;
+      --primary:#1759c7;
+      --line:#dce7f4;
+      --shadow:0 14px 40px rgba(20,45,90,.12);
+      --radius:22px;
+      --max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(23,89,199,.08), transparent 30%),
+        radial-gradient(circle at top right, rgba(229,57,53,.08), transparent 26%),
+        var(--bg);
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .wrap{width:min(100% - 28px, var(--max));margin:auto}
+    .topbar{
+      position:sticky;top:0;z-index:20;
+      backdrop-filter: blur(14px);
+      background:rgba(255,255,255,.84);
+      border-bottom:1px solid rgba(220,231,244,.9);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:14px 0;gap:18px;
+    }
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px}
+    .brand img{width:54px;height:54px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+    .navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .navlinks a{font-weight:700;color:var(--muted)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:14px 22px;border-radius:999px;font-weight:800;
+      transition:.2s ease; box-shadow:var(--shadow);
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn.primary{background:linear-gradient(135deg,var(--primary),#0e7cff);color:#fff}
+    .btn.secondary{background:#fff;border:1px solid var(--line)}
+    .hero{padding:52px 0 28px}
+    .hero-grid{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;
+    }
+    .tag{
+      display:inline-block;padding:9px 14px;border-radius:999px;
+      background:#eaf2ff;color:var(--primary);font-weight:800;font-size:14px;
+      margin-bottom:16px;
+    }
+    h1{
+      font-size:clamp(34px,6vw,64px);line-height:1.02;margin:0 0 16px;font-weight:900;
+    }
+    .lead{
+      font-size:18px;line-height:1.7;color:var(--muted);max-width:670px;margin:0 0 24px;
+    }
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+    .mini-points{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-weight:700}
+    .mini-points span{
+      background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:999px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg,#fff,#eef6ff);
+      padding:18px;border-radius:28px;box-shadow:var(--shadow);border:1px solid #edf2f8;
+    }
+    .hero-card img{border-radius:20px;width:100%;height:auto;object-fit:contain;background:#f5f7fb}
+    section{padding:34px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}
+    .section-head h2{font-size:clamp(28px,4vw,42px);margin:0}
+    .section-head p{max-width:650px;color:var(--muted);margin:0;line-height:1.7}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{
+      background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+      overflow:hidden;box-shadow:var(--shadow);
+    }
+    .card img{height:320px;width:100%;object-fit:cover}
+    .card-body{padding:18px}
+    .card h3{margin:0 0 8px;font-size:22px}
+    .card p{margin:0;color:var(--muted);line-height:1.65}
+    .about{
+      display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;
+    }
+    .panel{
+      background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:var(--shadow);
+    }
+    .panel img{border-radius:18px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+    .stat{
+      background:#f6faff;border:1px solid var(--line);border-radius:20px;padding:18px;
+    }
+    .stat strong{display:block;font-size:28px;margin-bottom:6px}
+    .gallery{columns:3 280px;column-gap:16px}
+    .gallery .shot{
+      break-inside:avoid;margin:0 0 16px;background:#fff;border:1px solid var(--line);
+      border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    }
+    .gallery .shot img{width:100%;height:auto}
+    .gallery .cap{padding:12px 14px;color:var(--muted);font-weight:700}
+    .contact{
+      display:grid;grid-template-columns:1.05fr .95fr;gap:22px
+    }
+    .list{display:grid;gap:14px;margin-top:18px}
+    .item{
+      display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);
+      border-radius:18px;background:#fbfdff;
+    }
+    .icon{
+      width:42px;height:42px;border-radius:12px;background:#eaf2ff;color:var(--primary);
+      display:grid;place-items:center;font-weight:900;flex:0 0 42px
+    }
+    .cta-box{
+      background:linear-gradient(135deg,#12325d,#0f6fff);
+      color:#fff;border-radius:30px;padding:28px;box-shadow:var(--shadow);
+    }
+    .cta-box p{color:rgba(255,255,255,.85);line-height:1.7}
+    .foot{
+      padding:24px 0 40px;color:var(--muted);text-align:center
+    }
+    @media (max-width: 920px){
+      .hero-grid,.grid-3,.about,.contact{grid-template-columns:1fr}
+      .navlinks{display:none}
+      .card img{height:280px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#">
+        <img src="logo.png" alt="BUDGET JUNCTION logo">
+        <div>
+          <div>BUDGET JUNCTION</div>
+          <small style="color:#5d6b82;font-weight:700">Customized Acrylic & Printing Works</small>
+        </div>
+      </a>
+      <div class="navlinks">
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn primary" href="https://wa.me/917084644563" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag">Custom Gifts • Acrylic Works • Printing Works</div>
+        <h1>Custom products that make every order feel special.</h1>
+        <p class="lead">
+          BUDGET JUNCTION brings your ideas to life with custom keychains, name plates, mobile skins,
+          nikah books, festive items, acrylic frames and more. Perfect for personal gifts, events and daily use.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://wa.me/917084644563?text=Hello%20BUDGET%20JUNCTION%2C%20I%20want%20to%20place%20an%20order." target="_blank">WhatsApp Now</a>
+          <a class="btn secondary" href="#gallery">See Our Work</a>
+        </div>
+        <div class="mini-points">
+          <span>Custom Design</span>
+          <span>Gift Ready</span>
+          <span>Made with Care</span>
+          <span>Jaunpur</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="shop-front.jpeg" alt="BUDGET JUNCTION shop front">
+      </div>
+    </div>
+  </header>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Popular products</h2>
+        <p>These are some of the custom items shown in your photos. You can add prices later whenever you want.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="keychain1.jpeg" alt="Custom acrylic keychain">
+          <div class="card-body">
+            <h3>Custom Keychains</h3>
+            <p>Name keychains, bike number keychains and special gift designs made to order.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="mobileskin2.jpeg" alt="Custom mobile skin">
+          <div class="card-body">
+            <h3>Mobile Skins</h3>
+            <p>Printed custom skins with photo, anime, bridal and stylish designs for phones.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="nikahbook-cover.jpeg" alt="Nikah book design">
+          <div class="card-body">
+            <h3>Nikah Books & Event Items</h3>
+            <p>Elegant nikah books and personalized event pieces designed for memorable occasions.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap about">
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:14px">
+          <h2 style="font-size:34px">Why people choose us</h2>
+        </div>
+        <p style="color:#5d6b82;line-height:1.8;margin:0">
+          From personalized gifts to decorative acrylic works, BUDGET JUNCTION focuses on neat finishing,
+          unique style and custom work based on customer needs.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>Custom</strong><span>Designs for names, gifts, events and mobile skins</span></div>
+          <div class="stat"><strong>Acrylic</strong><span>Creative name plates, frames and decorative work</span></div>
+          <div class="stat"><strong>Gift</strong><span>Useful for birthdays, weddings, nikah and festive orders</span></div>
+          <div class="stat"><strong>WhatsApp</strong><span>Easy ordering and quick discussion for custom work</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <img src="shop-interior.jpeg" alt="Inside BUDGET JUNCTION shop">
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Work gallery</h2>
+        <p>A quick look at the variety of products available at BUDGET JUNCTION.</p>
+      </div>
+      <div class="gallery">
+        <div class="shot"><img src="nameplate1.jpeg" alt="Acrylic name plate"><div class="cap">Acrylic name plate</div></div>
+        <div class="shot"><img src="keychain2.jpeg" alt="Custom name keychain"><div class="cap">Name keychain</div></div>
+        <div class="shot"><img src="nameplate2.jpeg" alt="Another acrylic name plate"><div class="cap">Personalized name display</div></div>
+        <div class="shot"><img src="umrahframe.jpeg" alt="Umrah acrylic frame"><div class="cap">Acrylic blessing frame</div></div>
+        <div class="shot"><img src="mobileskin1.jpeg" alt="Custom mobile skin with world map"><div class="cap">World map mobile skin</div></div>
+        <div class="shot"><img src="mobileskin3.jpeg" alt="Custom bride mobile skin"><div class="cap">Photo mobile skin</div></div>
+        <div class="shot"><img src="nikahbook-open.jpeg" alt="Nikah book inside"><div class="cap">Nikah book inside design</div></div>
+        <div class="shot"><img src="festival-decor.jpeg" alt="Festival acrylic decor"><div class="cap">Festival acrylic decor</div></div>
+        <div class="shot"><img src="eid-cards1.jpeg" alt="Eid cards"><div class="cap">Eid cards</div></div>
+        <div class="shot"><img src="eid-cards2.jpeg" alt="Gift card product"><div class="cap">Festive money card</div></div>
+        <div class="shot"><img src="product-wall.jpeg" alt="In-store product display"><div class="cap">In-store product display</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:10px">
+          <h2 style="font-size:34px">Contact us</h2>
+        </div>
+        <p style="margin:0;color:#5d6b82;line-height:1.8">
+          Want to place a custom order? Message us on WhatsApp and share your photo, name or design idea.
+        </p>
+        <div class="list">
+          <div class="item">
+            <div class="icon">☎</div>
+            <div><strong>WhatsApp</strong><br><a href="https://wa.me/917084644563" target="_blank">+91 70846 44563</a></div>
+          </div>
+          <div class="item">
+            <div class="icon">⌂</div>
+            <div><strong>Shop Name</strong><br>BUDGET JUNCTION</div>
+          </div>
+          <div class="item">
+            <div class="icon">📍</div>
+            <div><strong>Location</strong><br>Jaunpur</div>
+          </div>
+        </div>
+      </div>
+      <div class="cta-box">
+        <h2 style="margin-top:0;font-size:36px">Ready to order?</h2>
+        <p>
+          Send your product idea, photo or name on WhatsApp and get a custom design made for your occasion.
+        </p>
+        <a class="btn secondary" style="background:#fff;color:#12325d;font-weight:900" href="https://wa.me/917084644563?text=Hello%20BUDGET%20JUNCTION%2C%20I%20want%20to%20know%20more%20about%20your%20products." target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap foot">
+    © 2026 BUDGET JUNCTION • Customized Acrylic & Printing Works
+  </div>
+</body>
+</html>
